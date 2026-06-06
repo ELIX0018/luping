@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build *)",
+      "Bash(GOOS=windows GOARCH=amd64 go vet *)",
+      "Bash(GOOS=windows GOARCH=amd64 go version *)"
+    ]
+  }
+}

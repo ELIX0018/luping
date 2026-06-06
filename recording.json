@@ -1,0 +1,118 @@
+{
+  "name": "Recording 2026-06-06 20:11:58",
+  "created_at": "2026-06-06T20:11:58.4949953+08:00",
+  "actions": [
+    {
+      "type": "delay",
+      "element": {
+        "abs_x": 0,
+        "abs_y": 0
+      },
+      "timestamp": "2026-06-06T20:11:55.1866043+08:00",
+      "delay_ms": 1181
+    },
+    {
+      "type": "click",
+      "element": {
+        "class_name": "Microsoft.UI.Content.DesktopChildSiteBridge",
+        "control_type": 50033,
+        "control_type_str": "Pane",
+        "window_title": "luping - 文件资源管理器",
+        "window_class": "CabinetWClass",
+        "rel_x": 0.3736842105263158,
+        "rel_y": 0.7164179104477612,
+        "abs_x": 1041,
+        "abs_y": 171
+      },
+      "timestamp": "2026-06-06T20:11:55.1866043+08:00"
+    },
+    {
+      "type": "wait_window",
+      "element": {
+        "abs_x": 0,
+        "abs_y": 0
+      },
+      "timestamp": "2026-06-06T20:11:56.6159179+08:00",
+      "wait_window_title": "fsdownload - 文件资源管理器",
+      "wait_window_class": "CabinetWClass",
+      "wait_timeout_ms": 10000
+    },
+    {
+      "type": "delay",
+      "element": {
+        "abs_x": 0,
+        "abs_y": 0
+      },
+      "timestamp": "2026-06-06T20:11:56.6159179+08:00",
+      "delay_ms": 1429
+    },
+    {
+      "type": "click",
+      "element": {
+        "name": "项目视图",
+        "class_name": "UIItemsView",
+        "control_type": 50008,
+        "control_type_str": "List",
+        "window_title": "fsdownload - 文件资源管理器",
+        "window_class": "CabinetWClass",
+        "rel_x": 0.35353535353535354,
+        "rel_y": 0.5492125984251969,
+        "abs_x": 1051,
+        "abs_y": 488
+      },
+      "timestamp": "2026-06-06T20:11:56.6159179+08:00"
+    },
+    {
+      "type": "click",
+      "element": {
+        "name": "项目视图",
+        "class_name": "UIItemsView",
+        "control_type": 50008,
+        "control_type_str": "List",
+        "window_title": "fsdownload - 文件资源管理器",
+        "window_class": "CabinetWClass",
+        "rel_x": 0.35353535353535354,
+        "rel_y": 0.5492125984251969,
+        "abs_x": 1051,
+        "abs_y": 488
+      },
+      "timestamp": "2026-06-06T20:11:56.7657933+08:00"
+    },
+    {
+      "type": "wait_window",
+      "element": {
+        "abs_x": 0,
+        "abs_y": 0
+      },
+      "timestamp": "2026-06-06T20:11:58.4249576+08:00",
+      "wait_window_title": "luping - 文件资源管理器",
+      "wait_window_class": "CabinetWClass",
+      "wait_timeout_ms": 10000
+    },
+    {
+      "type": "delay",
+      "element": {
+        "abs_x": 0,
+        "abs_y": 0
+      },
+      "timestamp": "2026-06-06T20:11:58.4249576+08:00",
+      "delay_ms": 1659
+    },
+    {
+      "type": "click",
+      "element": {
+        "name": "项目视图",
+        "class_name": "UIItemsView",
+        "control_type": 50008,
+        "control_type_str": "List",
+        "window_title": "luping - 文件资源管理器",
+        "window_class": "CabinetWClass",
+        "rel_x": 0.06060606060606061,
+        "rel_y": 0.8464566929133859,
+        "abs_x": 761,
+        "abs_y": 639
+      },
+      "timestamp": "2026-06-06T20:11:58.4249576+08:00"
+    }
+  ]
+}
